@@ -1,0 +1,43 @@
+station_id,channel,start_utc,end_utc,issue,action,note
+S02,pressure_hpa,2025-03-21 11:00,2025-04-11 23:50,Pressure shift around board replacement,exclude,"Median pressure shifted +5.85 hPa (before 832.90, after 838.75). Board replacement was reported without calibration; time assumed 11:00 UTC and remains uncertain."
+S03,temp_c,2025-03-05 14:20,2025-03-05 14:20,Extreme temperature reading,exclude,Temperature of -40.0 C reached the screening boundary (-40 C or 85 C); verify against neighboring readings and sensor specifications.
+S03,temp_c,2025-03-12 03:40,2025-03-12 03:40,Extreme temperature reading,exclude,Temperature of 85.0 C reached the screening boundary (-40 C or 85 C); verify against neighboring readings and sensor specifications.
+S03,temp_c,2025-04-02 22:10,2025-04-02 22:10,Extreme temperature reading,exclude,Temperature of -40.0 C reached the screening boundary (-40 C or 85 C); verify against neighboring readings and sensor specifications.
+S03,temp_c,2025-04-08 09:50,2025-04-08 09:50,Extreme temperature reading,exclude,Temperature of 85.0 C reached the screening boundary (-40 C or 85 C); verify against neighboring readings and sensor specifications.
+S04,rain_mm,2025-04-02 16:10,2025-04-02 16:10,Large rainfall reading near gauge cleaning,keep,"11.0 mm in a 10-minute interval is unusual. Gauge obstruction/cleaning was noted that day, but the value may be real; retain pending independent comparison."
+S04,rain_mm,2025-04-02 16:20,2025-04-02 16:20,Large rainfall reading near gauge cleaning,keep,"11.2 mm in a 10-minute interval is unusual. Gauge obstruction/cleaning was noted that day, but the value may be real; retain pending independent comparison."
+S04,rain_mm,2025-04-02 16:30,2025-04-02 16:30,Large rainfall reading near gauge cleaning,keep,"11.2 mm in a 10-minute interval is unusual. Gauge obstruction/cleaning was noted that day, but the value may be real; retain pending independent comparison."
+S05,rh_pct,2025-03-07 12:10,2025-03-07 12:10,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 13:30,2025-03-07 13:30,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 14:00,2025-03-07 14:00,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 14:30,2025-03-07 14:30,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 15:00,2025-03-07 15:00,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 15:40,2025-03-07 15:40,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 16:00,2025-03-07 16:00,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 16:30,2025-03-07 16:30,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 16:50,2025-03-07 17:00,Relative humidity above 100%,exclude,2 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 17:50,2025-03-07 17:50,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 18:20,2025-03-07 18:20,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 18:50,2025-03-07 18:50,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 19:10,2025-03-07 19:30,Relative humidity above 100%,exclude,3 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 20:00,2025-03-07 20:00,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 20:30,2025-03-07 20:30,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 20:50,2025-03-07 20:50,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 21:10,2025-03-07 21:40,Relative humidity above 100%,exclude,4 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-07 22:40,2025-03-07 23:40,Relative humidity above 100%,exclude,7 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-08 00:10,2025-03-08 00:40,Relative humidity above 100%,exclude,4 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-08 01:00,2025-03-08 01:00,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-08 01:20,2025-03-08 02:10,Relative humidity above 100%,exclude,6 consecutive 10-minute readings exceed 100% RH (maximum 102.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-08 02:30,2025-03-08 02:30,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-08 02:50,2025-03-08 02:50,Relative humidity above 100%,exclude,1 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-08 03:10,2025-03-08 05:50,Relative humidity above 100%,exclude,17 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-08 06:10,2025-03-08 06:30,Relative humidity above 100%,exclude,3 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-08 06:50,2025-03-08 07:00,Relative humidity above 100%,exclude,2 consecutive 10-minute readings exceed 100% RH (maximum 101.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-08 07:30,2025-03-08 08:50,Relative humidity above 100%,exclude,9 consecutive 10-minute readings exceed 100% RH (maximum 102.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-08 09:10,2025-03-08 12:50,Relative humidity above 100%,exclude,23 consecutive 10-minute readings exceed 100% RH (maximum 102.0%); validate sensor behavior before use.
+S05,rh_pct,2025-03-08 13:10,2025-03-11 00:00,Relative humidity above 100%,exclude,354 consecutive 10-minute readings exceed 100% RH (maximum 105.0%); validate sensor behavior before use.
+S05,metadata,2025-03-01 00:00,2025-04-11 23:50,GPS position differs from metadata,exclude,Mean valid GPS fix is 20454 m from listed coordinates (provisional 100 m screening threshold); verify site coordinates and GPS file.
+S06,all,2025-03-24 10:10,2025-03-24 16:00,Conflicting duplicate timestamps,exclude,"36 consecutive duplicated timestamps contain conflicting records; without provenance, selecting one would be arbitrary."
+S07,wind_kmh,2025-03-27 00:00,2025-04-11 23:50,Wind-speed decrease after anemometer replacement,exclude,Median wind speed decreased 81.8% (9.35 to 1.70 km/h) across comparison windows. Different-brand replacement noted; weather confounding means this is provisional.
+S08,all,2025-03-16 14:00,2025-03-18 01:30,Missing timestamps,exclude,214 expected 10-minute timestamps are missing within the observed data span; no values are imputed.
+S08,all,2025-04-05 00:00,2025-04-05 23:50,Identical duplicate timestamps,correct,144 consecutive duplicated timestamps contain identical records; retain one record per timestamp and remove redundant copies.
