@@ -1,6 +1,7 @@
 Harshit Arora
 Email: harshit.arora@mitwpu.edu.in
-Video: YOUR_VIDEO_LINK_HERE
+Video: (https://drive.google.com/file/d/1y01f1H8-wX3AaabbH81jmglnKfSm9m8j/view?usp=drive_link)
+
 Run: python checker.py "<dataset_folder_path>"
 
 # Ridgeline Network Health Checker
